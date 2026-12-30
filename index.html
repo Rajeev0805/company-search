@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Company search</title>
+    <style>
+        :root{
+            color-scheme:light dark;
+            --bg:#f5f7f8;
+            --card:#fff;
+            --ink:#14232b;
+            --dim:#53666f;
+            --line:#cfd9de;
+            --key:#0b5f73;
+            --hit:#fff0b8
+        }
+        @media(prefers-color-scheme:dark){
+            :root{
+                --bg:#10191e;
+                --card:#17242b;
+                --ink:#e6eef1;
+                --dim:#9db0b9;
+                --line:#30434d;
+                --key:#6cc7da;
+                --hit:#57480f
+            }
+        }
+        body{
+            margin:0 auto;
+            max-width:52rem;
+            padding:1rem;
+            background:var(--bg);
+            color:var(--ink);
+            font:16px/1.5 system-ui,sans-serif
+        }
+        h1{
+            font-size:1.4rem
+        }
+        label{
+            display:block;
+            font-size:.9rem;
+            color:var(--dim)
+        }
+        input,select,button{
+            font:inherit;
+            color:inherit;
+            background:var(--card);
+            border:1px solid var(--line);
+            border-radius:6px;
+            padding:.6rem;
+            box-sizing:border-box
+        }
+        input{
+            width:100%
+        }
+        .f{
+            display:flex;
+            gap:.5rem;
+            margin:.5rem 0
+        }
+        .f label{
+            flex:1
+        }
+        select{
+            width:100%
+        }
+        ul{
+            list-style:none;
+            padding:0
+        }
+        li{
+            background:var(--card);
+            border-bottom:1px solid var(--line);
+            padding:.8rem;overflow-wrap:anywhere
+        }
+h2{font-size:1.05rem;margin:0;color:var(--key)}p{margin:.25rem 0}.d{display:flex;flex-wrap:wrap;gap:0 1.2rem;font-size:.9rem;color:var(--dim)}
+.y{font-weight:700}.n{display:inline-block;border:1px dashed var(--key);padding:0 .4rem;font-size:.85rem}mark{font-weight:700;background:var(--hit);color:inherit}
+</style></head><body>
+<h1>Company search</h1>
+<label for="q">Company name, old name or company number</label>
+<input id="q" type="search" autocomplete="off" spellcheck="false">
+<div class="f"><label>State<select id="state"><option value="">All states</option></select></label>
+<label>Status<select id="status"><option value="">All statuses</option></select></label></div>
+<p id="msg" role="status"></p><ul id="list"></ul><button id="more" hidden>Show more</button>
+<script src="data.js"></script><script src="app.js"></script></body></html>
