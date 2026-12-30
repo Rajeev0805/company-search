@@ -73,13 +73,49 @@
             border-bottom:1px solid var(--line);
             padding:.8rem;overflow-wrap:anywhere
         }
-h2{font-size:1.05rem;margin:0;color:var(--key)}p{margin:.25rem 0}.d{display:flex;flex-wrap:wrap;gap:0 1.2rem;font-size:.9rem;color:var(--dim)}
-.y{font-weight:700}.n{display:inline-block;border:1px dashed var(--key);padding:0 .4rem;font-size:.85rem}mark{font-weight:700;background:var(--hit);color:inherit}
-</style></head><body>
-<h1>Company search</h1>
-<label for="q">Company name, old name or company number</label>
-<input id="q" type="search" autocomplete="off" spellcheck="false">
-<div class="f"><label>State<select id="state"><option value="">All states</option></select></label>
-<label>Status<select id="status"><option value="">All statuses</option></select></label></div>
-<p id="msg" role="status"></p><ul id="list"></ul><button id="more" hidden>Show more</button>
-<script src="data.js"></script><script src="app.js"></script></body></html>
+        h2{
+            font-size:1.05rem;
+            margin:0;
+            color:var(--key)
+        }
+        p{
+            margin:.25rem 0
+        }
+        .d{
+            display:flex;
+            flex-wrap:wrap;
+            gap:0 1.2rem;
+            font-size:.9rem;
+            color:var(--dim)
+        }
+        .y{
+            font-weight:700
+        }
+        .n{
+            display:inline-block;
+            border:1px dashed var(--key);
+            padding:0 .4rem;
+            font-size:.85rem
+        }
+        mark{
+            font-weight:700;
+            background:var(--hit);
+            color:inherit
+        }
+    </style>
+    </head>
+    <body>
+        <h1>Company search</h1>
+        <label for="q">Company name, old name or company number</label>
+        <input id="q" type="search" autocomplete="off" spellcheck="false">
+        <div class="f">
+            <label>State<select id="state"><option value="">All states</option></select></label>
+            <label>Status<select id="status"><option value="">All statuses</option></select></label>
+        </div>
+        <p id="msg" role="status"></p>
+        <ul id="list"></ul>
+        <button id="more" hidden>Show more</button>
+        <script src="data.js"></script>
+        <script src="app.js"></script>
+    </body>
+</html>
